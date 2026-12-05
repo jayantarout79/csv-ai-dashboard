@@ -1,0 +1,9 @@
+# Packages for the CSV -> AI Dashboard.
+streamlit
+pandas
+plotly
+google-genai
+python-dotenv
+
+# For running tests
+pytest
