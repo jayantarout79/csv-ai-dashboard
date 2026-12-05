@@ -6,6 +6,8 @@ Upload any CSV, get charts automatically, and ask questions about your data in E
 
 How it works: the AI writes **one line of pandas code**, the app checks that the line is safe, runs it on **your** data, and only then does the AI write the answer from that result. So the numbers come from your file, not from the AI's memory.
 
+> 🛠️ **Want to build it yourself from scratch?** Follow the step-by-step AI prompts (0–8) in **[PROMPTS.md](PROMPTS.md)**, the same ones used in the live session.
+
 ---
 
 ## What you need
